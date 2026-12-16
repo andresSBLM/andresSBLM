@@ -1,16 +1,20 @@
-## Hi there 👋
+# Andrés Serrano
 
-<!--
-**andresSBLM/andresSBLM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Tecnologías
 
-Here are some ideas to get you started:
+- Frontend: HTML, CSS, JavaScript, Tailwind CSS, daisyUI
+- Backend: PHP, Laravel, python
+- Bases de datos: PostgreSQL
+- Herramientas: Git, GitHub, Vagrant, Linux (Debian)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos
+
+- [Juego apagar el incendio](https://github.com/andressblm/nombre-del-repositorio): juego en JavaScript con tablero de casillas, fuego que se propaga, enemigos, diferentes armas de agua, objeros , inventario y vida. HTML, CSS y JavaScript.
+
+## Formación
+
+- Técnico Superior en Desarrollo de Aplicaciones Web (DAW), IES Doñana
+
+## Contacto
+
+- Correo: andresserranoblm13@gmail.com
